@@ -149,7 +149,4 @@ h3 { font-size: 25px; font-weight: 400; }
   .contact-details { font-size: 20px; }
 }
 
-/* Black & white artworks, revealed in colour on hover */
-.hero-image img, .frame img, .contact-image img { filter: grayscale(1) contrast(1.05); transition: filter 1.2s ease; }
-.hero-image:hover img, .frame:hover img, .contact-image:hover img { filter: grayscale(0) contrast(1); }
 @media (max-width: 560px) { .logo img { width: 120px; } }
