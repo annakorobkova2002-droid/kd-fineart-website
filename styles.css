@@ -58,7 +58,7 @@ h3 { font-size: 25px; font-weight: 400; }
 
 /* Hero */
 .hero { display: grid; grid-template-columns: 5fr 6fr; min-height: 100vh; background: var(--paper); }
-.hero-text { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 140px 6% 90px 8%; }
+.hero-text { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 140px 6% 90px max(40px, calc((100vw - 1180px) / 2 + 40px)); }
 .rule { display: block; width: 64px; height: 1px; background: var(--gold); margin: 40px 0 32px; }
 .link-cta { color: var(--ink); text-decoration: none; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; border-bottom: 1px solid var(--gold); padding-bottom: 8px; transition: color .3s; }
 .link-cta:hover { color: var(--gold); }
